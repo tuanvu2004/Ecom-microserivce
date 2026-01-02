@@ -1,0 +1,32 @@
+{
+  "name": "order-service",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "tsx watch --env-file=.env src/index.ts",
+    "check-types": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@clerk/fastify": "^2.6.10",
+    "@repo/kafka": "*",
+    "@repo/order-db": "*",
+    "cors": "^2.8.5",
+    "date-fns": "^4.1.0",
+    "express": "^5.0.3",
+    "fastify": "^5.6.2",
+    "mongoose": "^9.0.2"
+  },
+  "devDependencies": {
+    "@repo/types": "*",
+    "@repo/typescript-config": "*",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.0",
+    "@types/node": "^20.19.27",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.2"
+  }
+}
